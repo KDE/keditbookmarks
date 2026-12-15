@@ -7,13 +7,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: keditbookmarks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2024-10-20 11:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -91,7 +92,7 @@ msgstr "&Kārtot alfabētiski"
 #: actionsimpl.cpp:136
 #, kde-format
 msgid "Set as T&oolbar Folder"
-msgstr "Noteikt kā &rīkjoslas mapi"
+msgstr "Iestatīt kā &rīkjoslas mapi"
 
 #: actionsimpl.cpp:140
 #, kde-format
@@ -116,12 +117,12 @@ msgstr "&Pārbaudīt statusu"
 #: actionsimpl.cpp:158
 #, kde-format
 msgid "Check Status: &All"
-msgstr "Pārbaudīt statusu: &visam"
+msgstr "Pārbaudīt statusu: &visām"
 
 #: actionsimpl.cpp:162
 #, kde-format
 msgid "Update All &Favicons"
-msgstr "Atjaunināt visas &vietnes ikonas"
+msgstr "Atjaunināt visu &vietņu ikonas"
 
 #: actionsimpl.cpp:166
 #, kde-format
@@ -131,7 +132,7 @@ msgstr "A&tcelt pārbaudes"
 #: actionsimpl.cpp:170
 #, kde-format
 msgid "Cancel &Favicon Updates"
-msgstr "Atcelt &vietnes ikonas atjaunināšanu"
+msgstr "Atcelt &vietņu ikonu atjaunināšanu"
 
 #: actionsimpl.cpp:176
 #, kde-format
@@ -141,7 +142,7 @@ msgstr "Importēt „&Netscape“ grāmatzīmes..."
 #: actionsimpl.cpp:182
 #, kde-format
 msgid "Import &Opera Bookmarks..."
-msgstr "Importēt „&Oper“a grāmatzīmes..."
+msgstr "Importēt „&Opera“ grāmatzīmes..."
 
 #: actionsimpl.cpp:192
 #, kde-format
@@ -197,7 +198,7 @@ msgstr "HTML grāmatzīmju saraksts (*.html)"
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Cut Items"
-msgstr "Izgriezt vienības"
+msgstr "Izgriezt vienumus"
 
 #: actionsimpl.cpp:349
 #, kde-format
@@ -232,7 +233,7 @@ msgstr "Kārtot alfabētiski"
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Delete Items"
-msgstr "Dzēst vienības"
+msgstr "Dzēst vienumus"
 
 #: bookmarkinfowidget.cpp:211
 #, kde-format
@@ -304,13 +305,14 @@ msgstr "%1 grāmatzīmes"
 #, kde-format
 msgid "Import as a new subfolder or replace all the current bookmarks?"
 msgstr ""
-"Vai importēt kā jaunu apakšmapi, vai arī aizvietot pašreizējās grāmatzīmes?"
+"Vai importēt kā jaunu apakšmapi, vai arī aizstāt visas pašreizējās "
+"grāmatzīmes?"
 
 #: importers.cpp:84
 #, kde-format
 msgctxt "@title:window"
 msgid "%1 Import"
-msgstr "%1 importēt"
+msgstr "%1 importēšana"
 
 #: importers.cpp:85
 #, kde-format
@@ -320,7 +322,7 @@ msgstr "Kā jaunu mapi"
 #: importers.cpp:86
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: importers.cpp:196
 #, kde-format
@@ -451,19 +453,19 @@ msgstr "Pārvietot „%1“"
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Set as Bookmark Toolbar"
-msgstr "Uzlikt kā grāmatzīmju rīkjoslu"
+msgstr "Iestatīt kā grāmatzīmju rīkjoslu"
 
 #: kbookmarkmodel/commands.cpp:517
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Copy Items"
-msgstr "Kopēt vienības"
+msgstr "Kopēt vienumus"
 
 #: kbookmarkmodel/commands.cpp:517
 #, kde-format
 msgctxt "(qtundo-format)"
 msgid "Move Items"
-msgstr "Pārvietot vienības"
+msgstr "Pārvietot vienumus"
 
 #: kbookmarkmodel/model.cpp:109
 #, kde-format
@@ -616,7 +618,7 @@ msgstr "Grāmatzīmju kārtotājs un redaktors"
 #: main.cpp:93
 #, kde-format
 msgid "Copyright 2000-2023, KDE developers"
-msgstr "Autortiesības 2000—2023, KDE izstrādātāji"
+msgstr "Autortiesības 2000–2023, KDE izstrādātāji"
 
 #: main.cpp:94
 #, kde-format
@@ -651,7 +653,7 @@ msgstr "Importēt grāmatzīmes no „Netscape“ (4.x un agrāka) formāta datn
 #: main.cpp:108
 #, kde-format
 msgid "Import bookmarks from a file in Internet Explorer's Favorites format"
-msgstr "Importēt grāmatzīmes no „Internet Explorer“ formāta datnes"
+msgstr "Importēt grāmatzīmes no „Internet Explorer“ izlases formāta datnes"
 
 #: main.cpp:109
 #, kde-format
@@ -686,7 +688,7 @@ msgstr "Eksportēt grāmatzīmes uz drukājamu HTML formāta datni"
 #: main.cpp:115
 #, kde-format
 msgid "Export bookmarks to a file in Internet Explorer's Favorites format"
-msgstr "Eksportēt grāmatzīmes uz „Internet Explorer“ iecienīto vietņu formātu"
+msgstr "Eksportēt grāmatzīmes uz „Internet Explorer“ izlases formāta datni"
 
 #: main.cpp:116
 #, kde-format
@@ -720,8 +722,8 @@ msgstr ""
 "Unikāls grāmatzīmju kolekcijas nosaukums. Parasti tas ir „kinstance“ "
 "nosaukums.\n"
 "Šim nosaukumam vajadzētu būt „konqueror“, ja tās ir „Konqueror“ grāmatzīmes, "
-"„kfile“, ja  — „KFileDialog“ grāmatzīmes u.tml.\n"
-"Beigu „D-Bus“ objekta ceļš ir „ /KBookmarkManager/<dbusObjectName>“"
+"„kfile“ — „KFileDialog“ grāmatzīmēm u.tml.\n"
+"Beigu „D-Bus“ objekta ceļš ir „/KBookmarkManager/<dbusObjectName>“"
 
 #: main.cpp:124
 #, kde-format
